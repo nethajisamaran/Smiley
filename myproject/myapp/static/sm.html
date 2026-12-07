@@ -1,0 +1,44 @@
+<html>
+    <head>
+        <title>
+            smile
+        </title>
+       
+    </head>
+    <body>
+        <canvas align="center"   id="canva" width="600px" height="500px" style="border: 2px solid red; ">
+
+        </canvas>
+    </body>
+     <script>
+         var c=document.getElementById("canva");
+         var Ctx=c.getContext("2d");
+         Ctx.beginPath();
+         Ctx.arc(300,250,100,0,2*Math.PI);
+         Ctx.lineWidth=5;
+         Ctx.fillStyle="yellow";
+         Ctx.fill();
+         Ctx.stroke();
+         Ctx.beginPath();
+         Ctx.arc(300,250,70,0,Math.PI)
+         Ctx.lineWidth=5;
+         Ctx.stroke();
+         Ctx.beginPath();
+         Ctx.arc(250,200,10,0,2*Math.PI);
+         Ctx.lineWidth=5;
+         Ctx.fillStyle="yellow";
+         Ctx.fill();
+         Ctx.stroke();
+         Ctx.beginPath();
+         Ctx.arc(350,200,10,0,2*Math.PI);
+         Ctx.lineWidth=5;
+         Ctx.fillStyle="yellow";
+         Ctx.fill();
+         Ctx.stroke();
+         Ctx.fill();
+         Ctx.stroke();
+         Ctx.font="30px Arial";
+         Ctx.fillText("Nethaji Samaran J 26015547",130,400);
+
+        </script>
+</html>
